@@ -21,9 +21,9 @@ flowchart LR
 ### Weather right now
 
 <!-- WEATHER:START -->
-Slatina: 🌤️ Mainly clear · **4.8°C** · **Humidity** 63% · **Wind** 14.5 km/h · **Pressure** 1012 hPa
+Slatina: ☀️ Clear sky · **-1.5°C** · **Humidity** 73% · **Wind** 6.5 km/h · **Pressure** 1019 hPa
 
-<sub>Updated 2026-12-12 12:00 UTC · Data: [Open-Meteo.com](https://open-meteo.com/)</sub>
+<sub>Updated 2026-12-13 05:00 UTC · Data: [Open-Meteo.com](https://open-meteo.com/)</sub>
 <!-- WEATHER:END -->
 
 ### Other things I've made
